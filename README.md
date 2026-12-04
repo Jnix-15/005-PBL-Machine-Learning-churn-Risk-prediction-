@@ -80,14 +80,6 @@ If the Kaggle dataset cannot be downloaded, the notebook generates a synthetic f
 4. Run all notebook cells in sequence.
 5. Explore the model results and interactive churn risk calculator.
 
-## 📚 Reference
-Original Kaggle Notebook:
-https://www.kaggle.com/code/sandipkolay/pbl-ml
-
-Original Author: Sandip Kolay
-
-This project is based on the referenced Kaggle notebook.
-
 ## 👩‍🎓 Student Details
 - Name: Riya Kumari Singh
 - Course: BCA (MAWT)
